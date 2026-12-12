@@ -1,8 +1,8 @@
-nome = 'Salumão'
-idade = 35
-mensagem = 'Bom dia'
-vivo = True
-altura = 1.68
+nome = input('Informe seu nome: ')
+idade = int(input("Informe sua idade: "))
+mensagem = input('Informe uma mensagem: ')
+vivo = True if input('Você é professor? s/n: ') == 's' else False
+altura = float(input('Informe altura (exemplo: 1.50): '))
 
 multiplicador = 25
 
@@ -21,3 +21,4 @@ print(type(idade))
 print(type(mensagem))
 print(type(vivo))
 print(type(altura))
+
