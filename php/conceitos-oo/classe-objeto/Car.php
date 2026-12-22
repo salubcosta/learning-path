@@ -1,19 +1,23 @@
 <?php
 
-class Car {
+class Car 
+{
     private string $color;
     private int $year;
 
-    public function __construct(string $color, int $year){
+    public function __construct(string $color, int $year)
+    {
         $this->color = $color;
         $this->year = $year;
     }
 
-    public function run(): string {
+    public function run(): string 
+    {
         return "The {$this->color} car is running...";
     }
 
-    public function stop(): string {
+    public function stop(): string 
+    {
         return "The {$this->color} car has stopped...";
     }
 
