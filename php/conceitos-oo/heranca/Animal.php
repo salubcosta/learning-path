@@ -1,20 +1,28 @@
 <?php
 
-class Animal {
+declare(strict_types=1);
+
+namespace ConceitosOO\Heranca;
+
+class Animal 
+{
     private string $name;
 
-    public function sleep() {
+    public function sleep() 
+    {
         return $this->name . " are sleeping...";
     }
 
-    public function setName(string $name){
+    public function setName(string $name)
+    {
         $this->name = $name;
     }
 }
 
-class Dog extends Animal {
-
-    public function sleep(){
+class Dog extends Animal 
+{
+    public function sleep()
+    {
         print parent::sleep();
         return "It's a dog...";
     }
@@ -23,4 +31,4 @@ class Dog extends Animal {
 $dog = new Dog();
 $dog->setName("Ted");
 
-print $dog->sleep();
+print $dog->sleep() . PHP_EOL;
